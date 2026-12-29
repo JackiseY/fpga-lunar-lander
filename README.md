@@ -1,6 +1,6 @@
 # Lunar Lander and Sequence Lock
 
-**Purdue University · ECE 270 · Introduction to Digital System Design · Spring–Summer 2025**
+**Purdue University · ECE 270 · Introduction to Digital System Design · Spring 2025**
 
 A SystemVerilog flight computer and an eight-bit sequence lock illustrate two ways a digital controller uses state. The lander classifies touchdown using the last velocity sampled in flight. The lock retains an alarm after the first incorrect bit, even if all remaining bits match.
 
