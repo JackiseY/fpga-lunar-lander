@@ -1,0 +1,147 @@
+frame,run,update,altitude_ft,displayed_velocity_ft_s,velocity_sample,fuel_units,phase
+1,controlled,0,4500,0,current,800,HOVER
+1,constant,0,4500,0,current,800,HOVER
+2,controlled,1,4500,0,current,795,HOVER
+2,constant,3,4500,0,current,785,HOVER
+3,controlled,2,4500,-5,current,795,DESCENT
+3,constant,6,4500,0,current,770,HOVER
+4,controlled,4,4485,-15,current,795,DESCENT
+4,constant,8,4500,0,current,760,HOVER
+5,controlled,5,4470,-20,current,795,DESCENT
+5,constant,11,4500,0,current,745,HOVER
+6,controlled,6,4450,-25,current,795,DESCENT
+6,constant,14,4500,0,current,730,HOVER
+7,controlled,7,4425,-30,current,795,DESCENT
+7,constant,17,4500,0,current,715,HOVER
+8,controlled,9,4360,-40,current,795,DESCENT
+8,constant,20,4500,0,current,700,HOVER
+9,controlled,10,4320,-45,current,795,DESCENT
+9,constant,23,4500,0,current,685,HOVER
+10,controlled,11,4275,-50,current,795,DESCENT
+10,constant,25,4500,0,current,675,HOVER
+11,controlled,12,4225,-55,current,795,DESCENT
+11,constant,28,4500,0,current,660,HOVER
+12,controlled,14,4110,-65,current,795,DESCENT
+12,constant,31,4500,0,current,645,HOVER
+13,controlled,15,4045,-70,current,795,DESCENT
+13,constant,34,4500,0,current,630,HOVER
+14,controlled,16,3975,-75,current,795,DESCENT
+14,constant,37,4500,0,current,615,HOVER
+15,controlled,17,3900,-80,current,795,DESCENT
+15,constant,39,4500,0,current,605,HOVER
+16,controlled,19,3735,-90,current,795,DESCENT
+16,constant,42,4500,0,current,590,HOVER
+17,controlled,20,3645,-95,current,795,DESCENT
+17,constant,45,4500,0,current,575,HOVER
+18,controlled,21,3550,-100,current,795,DESCENT
+18,constant,48,4500,0,current,560,HOVER
+19,controlled,22,3450,-105,current,795,DESCENT
+19,constant,51,4500,0,current,545,HOVER
+20,controlled,23,3345,-110,current,795,DESCENT
+20,constant,54,4500,0,current,530,HOVER
+21,controlled,25,3120,-120,current,795,DESCENT
+21,constant,56,4500,0,current,520,HOVER
+22,controlled,26,3000,-125,current,795,DESCENT
+22,constant,59,4500,0,current,505,HOVER
+23,controlled,27,2875,-130,current,795,BRAKING
+23,constant,62,4500,0,current,490,HOVER
+24,controlled,28,2745,-126,current,786,BRAKING
+24,constant,65,4500,0,current,475,HOVER
+25,controlled,30,2497,-118,current,768,BRAKING
+25,constant,68,4500,0,current,460,HOVER
+26,controlled,31,2379,-114,current,759,BRAKING
+26,constant,70,4500,0,current,450,HOVER
+27,controlled,32,2265,-110,current,750,BRAKING
+27,constant,73,4500,0,current,435,HOVER
+28,controlled,33,2155,-106,current,741,BRAKING
+28,constant,76,4500,0,current,420,HOVER
+29,controlled,35,1947,-98,current,723,BRAKING
+29,constant,79,4500,0,current,405,HOVER
+30,controlled,36,1849,-94,current,714,BRAKING
+30,constant,82,4500,0,current,390,HOVER
+31,controlled,37,1755,-90,current,705,BRAKING
+31,constant,85,4500,0,current,375,HOVER
+32,controlled,38,1665,-86,current,696,BRAKING
+32,constant,87,4500,0,current,365,HOVER
+33,controlled,40,1497,-78,current,678,BRAKING
+33,constant,90,4500,0,current,350,HOVER
+34,controlled,41,1419,-74,current,669,BRAKING
+34,constant,93,4500,0,current,335,HOVER
+35,controlled,42,1345,-70,current,660,BRAKING
+35,constant,96,4500,0,current,320,HOVER
+36,controlled,43,1275,-66,current,651,BRAKING
+36,constant,99,4500,0,current,305,HOVER
+37,controlled,44,1209,-62,current,642,BRAKING
+37,constant,102,4500,0,current,290,HOVER
+38,controlled,46,1089,-54,current,624,BRAKING
+38,constant,104,4500,0,current,280,HOVER
+39,controlled,47,1035,-50,current,615,BRAKING
+39,constant,107,4500,0,current,265,HOVER
+40,controlled,48,985,-46,current,606,BRAKING
+40,constant,110,4500,0,current,250,HOVER
+41,controlled,49,939,-42,current,597,BRAKING
+41,constant,113,4500,0,current,235,HOVER
+42,controlled,51,859,-34,current,579,BRAKING
+42,constant,116,4500,0,current,220,HOVER
+43,controlled,52,825,-30,current,570,BRAKING
+43,constant,118,4500,0,current,210,HOVER
+44,controlled,53,795,-26,current,561,BRAKING
+44,constant,121,4500,0,current,195,HOVER
+45,controlled,54,769,-22,current,552,DESCENT
+45,constant,124,4500,0,current,180,HOVER
+46,controlled,56,725,-22,current,542,DESCENT
+46,constant,127,4500,0,current,165,HOVER
+47,controlled,57,703,-22,current,537,DESCENT
+47,constant,130,4500,0,current,150,HOVER
+48,controlled,58,681,-22,current,532,DESCENT
+48,constant,133,4500,0,current,135,HOVER
+49,controlled,59,659,-22,current,527,DESCENT
+49,constant,135,4500,0,current,125,HOVER
+50,controlled,61,615,-22,current,517,DESCENT
+50,constant,138,4500,0,current,110,HOVER
+51,controlled,62,593,-22,current,512,DESCENT
+51,constant,141,4500,0,current,95,HOVER
+52,controlled,63,571,-22,current,507,DESCENT
+52,constant,144,4500,0,current,80,HOVER
+53,controlled,64,549,-22,current,502,DESCENT
+53,constant,147,4500,0,current,65,HOVER
+54,controlled,66,505,-22,current,492,DESCENT
+54,constant,149,4500,0,current,55,HOVER
+55,controlled,67,483,-22,current,487,DESCENT
+55,constant,152,4500,0,current,40,HOVER
+56,controlled,68,461,-22,current,482,DESCENT
+56,constant,155,4500,0,current,25,HOVER
+57,controlled,69,439,-22,current,477,DESCENT
+57,constant,158,4500,0,current,10,HOVER
+58,controlled,70,417,-22,current,472,DESCENT
+58,constant,161,4500,-5,current,0,FREE FALL
+59,controlled,72,373,-22,current,462,DESCENT
+59,constant,164,4470,-20,current,0,FREE FALL
+60,controlled,73,351,-22,current,457,DESCENT
+60,constant,166,4425,-30,current,0,FREE FALL
+61,controlled,74,329,-22,current,452,DESCENT
+61,constant,169,4320,-45,current,0,FREE FALL
+62,controlled,75,307,-22,current,447,DESCENT
+62,constant,172,4170,-60,current,0,FREE FALL
+63,controlled,77,263,-22,current,437,DESCENT
+63,constant,175,3975,-75,current,0,FREE FALL
+64,controlled,78,241,-22,current,432,DESCENT
+64,constant,178,3735,-90,current,0,FREE FALL
+65,controlled,79,219,-22,current,427,DESCENT
+65,constant,180,3550,-100,current,0,FREE FALL
+66,controlled,80,197,-22,current,422,DESCENT
+66,constant,183,3235,-115,current,0,FREE FALL
+67,controlled,82,153,-22,current,412,DESCENT
+67,constant,186,2875,-130,current,0,FREE FALL
+68,controlled,83,131,-22,current,407,DESCENT
+68,constant,189,2470,-145,current,0,FREE FALL
+69,controlled,84,109,-22,current,402,DESCENT
+69,constant,192,2020,-160,current,0,FREE FALL
+70,controlled,85,87,-22,current,397,DESCENT
+70,constant,195,1525,-175,current,0,FREE FALL
+71,controlled,87,43,-22,current,387,DESCENT
+71,constant,197,1170,-185,current,0,FREE FALL
+72,controlled,88,21,-22,current,382,DESCENT
+72,constant,200,600,-200,current,0,FREE FALL
+73,controlled,89,0,-22,incoming,377,LANDED
+73,constant,203,0,-210,incoming,0,CRASH
